@@ -26,28 +26,22 @@ That's it. Claude auto-loads each skill at session start and reaches for it when
 
 ### 🎯 The headliner
 
-| Skill | What it does |
-|---|---|
-| **`heist`** | Point it at a competitor — a name, URL, or GitHub repo — and it runs a research sweep, then hands you a **ranked "steal brief"**: exactly what to lift, what to leave, and why. A decision menu, not a wall of notes. Trigger: `heist cursor.com`. |
+**`heist`** — point it at any competitor (a name, URL, or GitHub repo) and it runs a research sweep, then hands you a **ranked "steal brief"**: what to lift, what to leave, and why. A decision menu, not a wall of notes. → `heist cursor.com`
 
-### 🔎 Verify — the judgment agents lack
+### 🩺 Verify — the judgment agents lack
 
-| Skill | What it does |
-|---|---|
-| **`diagnose-first`** | After a failed fix, **stop** and re-diagnose with fresh evidence — and if it only breaks in prod, pull the **real failing artifact**. Never ship the same guess twice. |
-| **`root-cause-fix`** | Bug in 2+ places? Read the whole data path and fix the **root once**, not each symptom. |
-| **`verify-claims`** | Never say "done" or cite a number without runtime **evidence you produced**. A green build ≠ it runs. |
-| **`reland-reverted`** | Before re-landing reverted code, **name the bug** that caused the revert — don't re-introduce it. |
+- **`diagnose-first`** — after a failed fix, **stop** and re-diagnose with fresh evidence; if it only breaks in prod, pull the **real failing artifact**. Never ship the same guess twice.
+- **`root-cause-fix`** — bug in 2+ places? Read the whole data path and fix the **root once**, not each symptom.
+- **`verify-claims`** — never say "done" or cite a number without runtime **evidence you produced**. A green build ≠ it runs.
+- **`reland-reverted`** — before re-landing reverted code, **name the bug** that caused the revert — don't re-introduce it.
 
-### 📐 Craft & meta
+### 🛠 Craft & meta
 
-| Skill | What it does |
-|---|---|
-| **`measure-first`** | On the 2nd CSS guess, **measure the pixels** — render, crop, or read the DOM. Then ship one real fix. |
-| **`mockup-iterate`** | Render every design at **desktop AND mobile** by default. Mobile is never an afterthought. |
-| **`use-existing-scripts`** | Check for a tool that already does it **before** reinventing curl/poll/grep mechanics inline. |
-| **`forge`** | Re-engineer a vague request into a **sharp prompt** — task, constraints, output — before acting. Trigger: `forge <request>`. |
-| **`research-tool`** | Check your **curated index first**, then the web. The cheap prior before the expensive dig. |
+- **`measure-first`** — on the 2nd CSS guess, **measure the pixels** (render, crop, or read the DOM), then ship one real fix.
+- **`mockup-iterate`** — render every design at **desktop AND mobile** by default. Mobile is never an afterthought.
+- **`use-existing-scripts`** — check for a tool that already does it **before** reinventing curl/poll/grep mechanics inline.
+- **`forge`** — re-engineer a vague request into a **sharp prompt** (task, constraints, output) before acting. → `forge <request>`
+- **`research-tool`** — check your **curated index first**, then the web. The cheap prior before the expensive dig.
 
 ---
 
