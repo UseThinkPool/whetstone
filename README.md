@@ -6,7 +6,7 @@ A free pack of [Claude Code](https://claude.com/claude-code) skills that make an
 
 > A whetstone is the stone you sharpen a blade on. (Also: we're a pool company, so — a *wet stone*. We'll see ourselves out.)
 
-`MIT` · free & open · 11 skills · zero config · works in any Claude Code project
+`MIT` · free & open · 10 skills · zero config · works in any Claude Code project
 
 ---
 
@@ -34,11 +34,9 @@ That's it. Claude auto-loads each skill at session start and reaches for it when
 
 | Skill | What it does |
 |---|---|
-| **`diagnose-first`** | After a failed fix, **stop** and re-diagnose with fresh evidence — never ship the same guess twice. |
+| **`diagnose-first`** | After a failed fix, **stop** and re-diagnose with fresh evidence — and if it only breaks in prod, pull the **real failing artifact**. Never ship the same guess twice. |
 | **`root-cause-fix`** | Bug in 2+ places? Read the whole data path and fix the **root once**, not each symptom. |
 | **`verify-claims`** | Never say "done" or cite a number without runtime **evidence you produced**. A green build ≠ it runs. |
-| **`verify-in-production`** | Reported broken *again*? Pull the **real failing artifact** before the next patch — not a synthetic repro. |
-| **`use-existing-scripts`** | Check for a tool that already does it **before** reinventing curl/poll/grep mechanics inline. |
 | **`reland-reverted`** | Before re-landing reverted code, **name the bug** that caused the revert — don't re-introduce it. |
 
 ### 📐 Craft & meta
@@ -47,6 +45,7 @@ That's it. Claude auto-loads each skill at session start and reaches for it when
 |---|---|
 | **`measure-first`** | On the 2nd CSS guess, **measure the pixels** — render, crop, or read the DOM. Then ship one real fix. |
 | **`mockup-iterate`** | Render every design at **desktop AND mobile** by default. Mobile is never an afterthought. |
+| **`use-existing-scripts`** | Check for a tool that already does it **before** reinventing curl/poll/grep mechanics inline. |
 | **`forge`** | Re-engineer a vague request into a **sharp prompt** — task, constraints, output — before acting. Trigger: `forge <request>`. |
 | **`research-tool`** | Check your **curated index first**, then the web. The cheap prior before the expensive dig. |
 
