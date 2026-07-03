@@ -6,7 +6,7 @@ A free pack of [Claude Code](https://claude.com/claude-code) skills that make an
 
 > A whetstone is the stone you sharpen a blade on. (Also: we're a pool company, so — a *wet stone*. We'll see ourselves out.)
 
-`MIT` · free & open · 10 skills · zero config · works in any Claude Code project
+`MIT` · free & open · 13 skills · zero config · works in any Claude Code project
 
 ---
 
@@ -35,6 +35,11 @@ That's it. Claude auto-loads each skill at session start and reaches for it when
 - **`verify-claims`** — never say "done" or cite a number without runtime **evidence you produced**. A green build ≠ it runs.
 - **`reland-reverted`** — before re-landing reverted code, **name the bug** that caused the revert — don't re-introduce it.
 
+### ✂️ Restraint — write less, touch less
+
+- **`simplicity-first`** — the **minimum code** that solves the actual problem. Walk the ladder: does it need to exist → does the codebase / stdlib / platform already do it → can it be one line?
+- **`surgical-changes`** — edit **only what the task requires**. No drive-by refactors, no "improving" adjacent code, no renames in passing. Every hunk traces to the ask.
+
 ### 🛠 Craft & meta
 
 - **`measure-first`** — on the 2nd CSS guess, **measure the pixels** (render, crop, or read the DOM), then ship one real fix.
@@ -42,6 +47,15 @@ That's it. Claude auto-loads each skill at session start and reaches for it when
 - **`use-existing-scripts`** — check for a tool that already does it **before** reinventing curl/poll/grep mechanics inline.
 - **`forge`** — re-engineer a vague request into a **sharp prompt** (task, constraints, output) before acting. → `forge <request>`
 - **`research-tool`** — check your **curated index first**, then the web. The cheap prior before the expensive dig.
+- **`compound`** — when a correction or a hard-won fix teaches you something, **mint it as a skill** on the spot. Lessons that stay in the conversation die with it; skills compound.
+
+---
+
+## The loop
+
+The skills are a menu; this is the method:
+
+**`forge`** the request → build small (**`simplicity-first`**, **`surgical-changes`**) → broke? **`diagnose-first`** → keeps breaking? **`root-cause-fix`** → done? prove it (**`verify-claims`**) → learned something? **`compound`** it.
 
 ---
 
