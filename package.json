@@ -1,13 +1,31 @@
 {
   "name": "whetstone",
-  "version": "0.1.1",
-  "description": "Sharpen your coding agent — a free pack of Claude Code skills that make it verify before it claims, diagnose before it guesses, and fix the root instead of the symptom.",
+  "version": "0.2.0",
+  "description": "Sharpen your coding agent — three Claude Code skills, no junk: heist (competitor steal briefs), forge (prompt sharpening), whip (senior-engineer discipline). npx whetstone.",
   "type": "module",
-  "bin": { "whetstone": "bin/install.mjs" },
-  "files": ["bin", "skills", "README.md", "LICENSE"],
-  "keywords": ["claude", "claude-code", "agent-skills", "agentskills", "ai", "skills", "coding-agent"],
+  "bin": {
+    "whetstone": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "agent-skills",
+    "agentskills",
+    "ai",
+    "skills",
+    "coding-agent"
+  ],
   "license": "MIT",
   "author": "Thinkpool",
   "homepage": "https://github.com/UseThinkPool/whetstone",
-  "repository": { "type": "git", "url": "git+https://github.com/UseThinkPool/whetstone.git" }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UseThinkPool/whetstone.git"
+  }
 }
