@@ -1,7 +1,7 @@
 {
   "name": "whetstone",
-  "version": "0.2.0",
-  "description": "Sharpen your coding agent — three Claude Code skills, no junk: heist (competitor steal briefs), forge (prompt sharpening), whip (senior-engineer discipline). npx whetstone.",
+  "version": "0.2.1",
+  "description": "Sharpen your coding agent — three Claude Code skills, no junk: heist (competitor steal briefs), forge (prompt sharpening), whip (seven disciplines of senior-engineer rigor). npx whetstone.",
   "type": "module",
   "bin": {
     "whetstone": "bin/install.mjs"

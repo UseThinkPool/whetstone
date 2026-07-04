@@ -42,7 +42,7 @@ forge add caching to the API
 
 ### 🪢 `whip` — enforce the discipline
 
-The senior-engineer reflexes an agent skips by default, in one skill:
+**Seven disciplines, one skill** — the senior-engineer reflexes an agent skips by default:
 
 - **Prove it or don't say it** — no "done" without runtime evidence you produced; a green build is parse-success, not proof.
 - **A failed fix means stop** — re-diagnose with fresh evidence; never ship the same guess twice. Prod-only bug? Pull the *real* failing artifact.

@@ -1,12 +1,12 @@
 ---
 name: whip
-description: The senior-engineer discipline pack in one skill — verify before claiming, diagnose before re-guessing, fix the root not the symptom, build the minimum, touch only what the task names, measure instead of eyeballing. Trigger on any "done / fixed / it works" claim, a fix that didn't land or a second "still broken", the same bug in 2+ places, re-landing reverted code, a second blind UI-constant tweak, a solution sprouting layers — or the word "whip".
+description: Seven disciplines in one skill — verify before claiming, diagnose before re-guessing, fix the root not the symptom, build the minimum, touch only what the task names, measure instead of eyeballing. Trigger on any "done / fixed / it works" claim, a fix that didn't land or a second "still broken", the same bug in 2+ places, re-landing reverted code, a second blind UI-constant tweak, a solution sprouting layers — or the word "whip".
 ---
 
 # whip
 
-Seven rules. Each one is a reflex a senior engineer has and an agent skips by
-default. Apply whichever the moment calls for; they compose.
+Seven disciplines, one skill. Each is a reflex a senior engineer has and an agent
+skips by default. Apply whichever the moment calls for; they compose.
 
 ## 1. Prove it or don't say it
 
